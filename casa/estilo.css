@@ -37,3 +37,9 @@ input[type=number]{width:84px;min-height:40px;font-size:16px;text-align:right;bo
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 body.tv #top,body.tv #tabs,body.tv #joy{display:none!important}
 body.tv #ayuda{font-size:24px}
+body.tv #ayuda{top:28px}
+#tvb{position:fixed;z-index:4;left:0;right:0;bottom:32px;display:flex;gap:12px;justify-content:center}
+#tvb button{display:flex;align-items:center;gap:12px;min-height:64px;padding:0 24px;border:0;border-radius:12px;font-family:inherit;font-weight:600;font-size:24px;line-height:1;background:#2a2320cc;color:#ffffffa6;outline:0}
+#tvb b{font-size:32px}
+#tvb .si{background:#fffaf2;color:#2a2320}
+#tvb .ya{background:#9b5a2a;color:#fff}
