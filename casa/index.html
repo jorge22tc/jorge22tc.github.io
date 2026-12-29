@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Mi casa en Boquete</title>
+<meta name="claude:search" content="Recorrido 3D a escala real de un proyecto de vivienda en Boquete: una casa moderna de 60 m², sin zinc, que crece a dos pisos, tres cuartos de alquiler en fila y siembra de plátano y yuca. Se camina como en un videojuego desde la PC o el teléfono, se mueven muebles, árboles y casas, se tocan las paredes para ver sus materiales y se calcula el costo por etapa con precios propios.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<canvas id="c" tabindex="0" aria-label="Vista 3D del proyecto"></canvas>
+<div id="carga"><h1>Mi casa en Boquete</h1><p id="cargaT">Preparando el terreno…</p><div id="cargaB"><i></i></div></div>
+<header id="top">
+ <div class="seg" role="group" aria-label="Forma de ver"><button id="mMapa" aria-pressed="true">Ver de arriba</button><button id="mCam" aria-pressed="false">Caminar</button></div>
+ <div class="seg" id="pisos" role="group" aria-label="Ver por dentro"><button id="bTecho" aria-pressed="false">Quitar techo</button></div>
+ 
+</header>
+<nav id="tabs" aria-label="Herramientas"><button data-p="etapas">Etapas</button><button data-p="agregar">Agregar</button><button data-p="materiales">Materiales</button><button data-p="costos">Costos</button><button data-p="mas">Más</button></nav>
+<aside id="panel" hidden><button id="cerrar" aria-label="Cerrar panel">Cerrar</button><div id="cont"></div></aside>
+<div id="sel" hidden></div>
+<div id="joy" hidden><i></i></div>
+<p id="ayuda" role="status"></p>
+<script type="module" src="app.min.js"></script>
+</body></html>
